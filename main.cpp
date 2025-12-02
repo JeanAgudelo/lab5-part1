@@ -52,7 +52,6 @@ int main() {
                 red.agregarConexion(origen, destino, costo);
                 red.calcularRutas();
             } else {
-                // Manejar error de entrada (si el usuario ingresa un no-entero)
                 cout << "Costo invalido. Intente de nuevo.\n";
                 cin.clear();
                 cin.ignore(numeric_limits<streamsize>::max(), '\n');
@@ -102,7 +101,6 @@ int main() {
             break;
         }
 
-        // Limpiar el buffer de entrada para evitar problemas en el siguiente bucle
         if (opcion != '0') {
             cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
